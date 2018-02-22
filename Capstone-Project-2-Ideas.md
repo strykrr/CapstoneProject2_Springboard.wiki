@@ -21,4 +21,7 @@ This dataset can be explored to learn some of the hidden insights such as the fo
 3. Which trend is currently dominant and how has it changes over time.
 4. Classify videos which are very famous and unpopular based on the Topics addressed and several other factors
 
+### 4)Movie Recommendation
+https://grouplens.org/datasets/movielens/
 
+The dataset from Movielens can be used for Movie recommendation based on various User Ratings for Different Genres.
