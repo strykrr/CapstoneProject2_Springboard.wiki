@@ -13,13 +13,15 @@ Music Analysis Data from FMV archives provides a good opportunity to generate fe
 ### 3)TED Talks
 https://www.kaggle.com/rounakbanik/ted-talks
 
-These datasets contain information about all audio-video recordings of TED Talks uploaded to the official TED.com website until September 21st, 2017. The TED main dataset contains information about all talks including number of views, number of comments, descriptions, speakers and titles. The TED transcripts dataset contains the transcripts for all talks available on TED.com.
+The TED main dataset contains information about all talks including number of views, number of comments, descriptions, speakers and titles and also TED transcripts dataset.
 
 This dataset can be explored to learn some of the hidden insights such as the following:-
-1. What are the factors churning up more comments.
+1. What are the Topics churning up more comments.
 2. What are the  factors contributing for most viewed videos on TED talks.
 3. Which trend is currently dominant and how has it changes over time.
 4. Classify videos which are very famous and unpopular based on the Topics addressed and several other factors
+5. Sentimental Analysis
+
 
 ### 4)Movie Recommendation
 https://grouplens.org/datasets/movielens/
