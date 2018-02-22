@@ -3,10 +3,12 @@ Listed below are  the Ideas for Capstone Project 2 at Springboard
 
 https://catalog.data.gov/dataset/college-scorecard
 
-College Scorecards make it easier for students to search for a college that is a good fit for them. They can use the College Scorecard to find out more about a college's affordability and value so they can make more informed decisions about which college to attend. 
+College Scorecards provides a great way to identify colleges which are affordable within the Vicinity and better understand the various facets involved in making decisions easier for students in fulfilling their dreams roles. This is a very High Dimensional Dataset having more than thousand Features, Principal Component Analysis can be used for Feature Extraction.Several Clustering Algorithms can be tried out to classify schools based on various underlying categories which are of interest to Students.
 
-### 2)TED Talks
+### 2)Music Analysis
+http://archive.ics.uci.edu/ml/datasets/FMA%3A+A+Dataset+For+Music+Analysis
 
+Music Analysis Data from FMV archives provides a good opportunity to generate features from metadata by querying API. These features can be Explored to see the trends and patterns across different Artists. Cluster Analysis can be used to classify them into different Genres.
 
 ### 3)TED Talks
 https://www.kaggle.com/rounakbanik/ted-talks
