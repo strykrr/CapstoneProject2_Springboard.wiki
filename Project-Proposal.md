@@ -4,7 +4,7 @@ Identify the Genres of Songs from a huge collection of dataset which is likely t
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
-Since the Digitalization of Songs online with multitude of collections, it is necessary to classify songs into different Genres for music lovers.
+Digitalization of Music has lead to multitude of song collection Online, Users would like to play songs of their taste which are Organized into Different Genres having similar patterns rather than exploring by themselves . This helps us to understand the patterns in the songs and broadly categorize them as Genres for Music Lovers.
 
 ### What data are you going to use for this? How will you acquire this data?
 
