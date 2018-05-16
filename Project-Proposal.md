@@ -4,11 +4,12 @@ Identify the Genres of Songs from a huge collection of dataset which is likely t
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
-Banks lend money to customers and reap huge profits in the form of interests incurred during the process of mortgage.Banks need to evaluate the Credibility of an applicant to avert risks from lending money to defaulters and benefit from lending to Trust Worthy customers.This process involves consideration of several factors at arriving credit score to judge a customer better and promote healthy relationship.
+Since the Digitalization of Songs online with multitude of collections, it is necessary to classify songs into different Genres for music lovers.
 
 ### What data are you going to use for this? How will you acquire this data?
 
-German Credit data consists of profile information of applicants available at https://archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data)
+This link from UCI repository consists huge collection of Songs for Clustering
+http://archive.ics.uci.edu/ml/datasets/FMA%3A+A+Dataset+For+Music+Analysis
 
 ### In brief, outline your approach to solving this problem (knowing that this might change later).
 
@@ -18,7 +19,9 @@ Below steps outline the approach involved in solving the problem
 
 2)Exploratory Data analysis to get a high level understanding of the dataset in hand.
 
-3)Apply various Machine Learning algorithms to unearth high value insights and predictions.
+3)Apply various Unsupervised Machine Learning algorithms to classify songs into Genres.
+
+4) Use Feature Extraction Techniques such as Principal Component Analysis.
 
 ### What are your deliverables? Typically, this would include code, along with a paper and/or a slide deck.
 
