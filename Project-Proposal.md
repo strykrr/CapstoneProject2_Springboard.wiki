@@ -1,6 +1,6 @@
 ### What is the problem you want to solve?
 
-Determine the credibility of a customer for granting loans based on the German credit rating.
+Identify the Genres of Songs from a huge collection of dataset which is likely to help Music lovers by enjoying similar songs matching their taste in a much better way of organizing.
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
