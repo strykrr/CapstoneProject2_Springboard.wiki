@@ -19,9 +19,9 @@ Below steps outline the approach involved in solving the problem
 
 2)Exploratory Data analysis to get a high level understanding of the dataset in hand.
 
-3)Apply various Unsupervised Machine Learning algorithms to classify songs into Genres.
+3)Use Feature Extraction Techniques such as Principal Component Analysis.
 
-4) Use Feature Extraction Techniques such as Principal Component Analysis.
+4)Apply various Unsupervised Machine Learning algorithms to classify songs into Genres.
 
 ### What are your deliverables? Typically, this would include code, along with a paper and/or a slide deck.
 
