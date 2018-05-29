@@ -1,16 +1,28 @@
 Listed below are  the Ideas for Capstone Project 2 at Springboard
-### 1)College Scorecard 
+
+### 1)Bag of Words Data Set
+
+http://archive.ics.uci.edu/ml/datasets/Bag+of+Words
+
+### 2)Reuter_50_50 Data Set  
+
+http://archive.ics.uci.edu/ml/datasets/Reuter_50_50#
+
+### 3)Health News in Twitter Data Set 
+
+http://archive.ics.uci.edu/ml/datasets/Health+News+in+Twitter
+### 3)College Scorecard 
 
 https://catalog.data.gov/dataset/college-scorecard
 
 College Scorecards provides a great way to identify colleges which are affordable within the Vicinity and better understand the various facets involved in making decisions easier for students in fulfilling their dreams roles. This is a very High Dimensional Dataset having more than thousand Features, Principal Component Analysis can be used for Feature Extraction.Several Clustering Algorithms can be tried out to classify schools based on various underlying categories which are of interest to Students.
 
-### 2)Music Analysis
+### 4)Music Analysis
 http://archive.ics.uci.edu/ml/datasets/FMA%3A+A+Dataset+For+Music+Analysis
 
 Music Analysis Data from FMV archives provides a good opportunity to generate features from metadata by querying API. These features can be Explored to see the trends and patterns across different Artists. Cluster Analysis can be used to classify them into different Genres.
 
-### 3)TED Talks
+### 5)TED Talks
 https://www.kaggle.com/rounakbanik/ted-talks
 
 The TED main dataset contains information about all talks including number of views, number of comments, descriptions, speakers and titles and also TED transcripts dataset.
@@ -23,7 +35,7 @@ This dataset can be explored to learn some of the hidden insights such as the fo
 5. Sentimental Analysis
 
 
-### 4)Movie Recommendation
+### 6)Movie Recommendation
 https://grouplens.org/datasets/movielens/
 
 The dataset from Movielens can be used for Movie recommendation based on various User Ratings for Different Genres.
