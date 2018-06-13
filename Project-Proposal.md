@@ -1,9 +1,10 @@
 ### What is the problem you want to solve?
 
-Identify the Genres of Songs from a huge collection of dataset which is likely to help Music lovers to enjoy similar songs matching their taste and also have better way of organizing songs.
+Identify the G of  from a huge collection of dataset which is likely to help Music lovers to enjoy similar songs matching their taste and also have better way of organizing songs.
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
+Econtalk is a famous podcast listened by people across the world and this classification of documents based on Topics similarity will give the listeners better idea on the podcasts to watch based on their interests. This would save them lot of time needed for exploring to go over the summary or preface instead its customizes the articles based on their similarity which acts as a recommendation based on their tastes.
 Digitalization of Music has lead to multitude of song collection Online, Users would like to play songs of their taste which are Organized into Different Genres having similar patterns rather than exploring by themselves . This helps us to understand the patterns in the songs and broadly categorize them as Genres for Music Lovers.
 
 ### What data are you going to use for this? How will you acquire this data?
