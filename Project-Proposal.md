@@ -11,7 +11,7 @@ Digitalization of Podcasts has lead to multitude of archive collection Online, U
 ### What data are you going to use for this? How will you acquire this data?
 
 This link from UCI repository consists huge collection of Songs for Clustering
-http://archive.ics.uci.edu/ml/datasets/FMA%3A+A+Dataset+For+Music+Analysis
+www.econlib.org/econtalk-favorite-by-date
 
 ### In brief, outline your approach to solving this problem (knowing that this might change later).
 
