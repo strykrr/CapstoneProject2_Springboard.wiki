@@ -1,6 +1,6 @@
 ### What is the problem you want to solve?
 
-Identify the G of  from a huge collection of dataset which is likely to help Music lovers to enjoy similar songs matching their taste and also have better way of organizing songs.
+Identify Podcasts which are similar based on the Semantic Structure of Topic in each of the documents  from a huge collection of Archives from Econtalk , this helps the listeners to enjoy podcasts which are more relevant to their taste.
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
