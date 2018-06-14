@@ -10,14 +10,14 @@ Econtalk is a famous podcast listened by people across the world, classification
 
 ### What data are you going to use for this? How will you acquire this data?
 
-This link from UCI repository consists huge collection of Songs for Clustering
+This is a link to the Archive of Econtalk Podcasts. Web scraping of the transcripts into text format provides an opportunity for Clustering of Topics.
 www.econlib.org/econtalk-favorite-by-date
 
 ### In brief, outline your approach to solving this problem (knowing that this might change later).
 
 Below steps outline the approach involved in solving the problem
 
-1) Web scraping of Podcast from Econtalk Archives into Text format for further Process.
+1)Web scraping of Podcast from Econtalk Archives into Text format.
 
 2)Exploratory Data analysis to get a high level understanding of the dataset at hand.
 
