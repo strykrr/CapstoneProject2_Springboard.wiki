@@ -1,6 +1,6 @@
 ### What is the problem you want to solve?
 
-Identify similarity and dissimilarity of Podcasts from huge collection of archives in Econtalk based on the Semantic Structure of Topics covered in the Text documents and understand how far 
+Identify similarity and dissimilarity of Podcasts from huge collection of archives in Econtalk based on the Semantic Structure of Topics covered in the Text documents.
 
 ### Who is your client and why do they care about this problem? In other words, what will your client DO or DECIDE based on your analysis that they wouldn’t have otherwise?
 
